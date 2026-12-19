@@ -9,12 +9,12 @@ A self-contained static web app for **APSC CCE**, **UPSC CSE**, and **UPSC CDSE*
 - `README.md` — Repo overview and GitHub Pages deployment steps
 
 ## What's Included
-- **8,727 Prelims MCQs** mapped to the 7 official GS Paper-I syllabus topics (`1,061` Assam-tagged):
+- **9,327 Prelims MCQs** mapped to the 7 official GS Paper-I syllabus topics (`1,077` Assam-tagged):
   - **APSC CCE Prelims**: 1,166 MCQs
-  - **APSC Allied GS Exams**: 2,622 MCQs
+  - **APSC Allied GS Exams**: 3,222 MCQs
   - **UPSC CSE Prelims (1995–2026)**: 2,515 MCQs
   - **UPSC CDSE GK (2007–2026)**: 2,424 MCQs
-- **Mains PYQ Trackers**: Unified **APSC Mains** tracker + **UPSC Mains** tracker
+- **Mains PYQ Trackers**: Unified **APSC Mains** tracker + **UPSC Mains** tracker (1,057 PYQs)
 - **Interactive MOCK TEST Builder** (fresh random shuffle, 2-hour auto-submit timer, full **Review & Recall** page):
   - **APSC Prelims Mock**: 100 Qs · 33% Assam (33 Assam + 67 General) · `+2 / −0.5` (Max 200)
   - **UPSC Prelims Mock**: 100 Qs · 0% Assam · `+2 / −0.667` (Max 200)
