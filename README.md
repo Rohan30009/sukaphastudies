@@ -3,7 +3,7 @@
 A self-contained static web app for **APSC CCE**, **UPSC CSE**, and **UPSC CDSE** preparation.
 
 ## Files Included
-- `index.html` — The complete interactive tracker (works standalone; logo is also embedded inline)
+- `index.html` — The complete interactive tracker (standalone; logo embedded inline)
 - `.nojekyll` — Disables Jekyll processing on GitHub Pages
 - `logo.jpg` — Standalone copy of the tracker logo image
 - `README.md` — Repo overview and GitHub Pages deployment steps
